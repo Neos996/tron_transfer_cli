@@ -1,0 +1,28 @@
+# Tron Transfer CLI Configuration Example
+
+network:
+  type: "mainnet"  # mainnet, shasta, nile
+  http_api: "https://api.trongrid.io"
+
+accounts:
+  default_sender: "account1"
+  
+  list:
+    account1:
+      name: "Main Account"
+      address: "YOUR_TRON_ADDRESS_HERE"
+      private_key: "YOUR_PRIVATE_KEY_HERE"
+
+tokens:
+  usdt:
+    contract: "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+    decimals: 6
+  
+  usdc:
+    contract: "TEkxiTehnzSmSe2XqrBj4w32RUN966rdz8"
+    decimals: 6
+
+transfer:
+  fee_limit: 100000000  # 100 TRX
+  confirmation_timeout: 60
+  require_confirmation: true

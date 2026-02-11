@@ -1,0 +1,46 @@
+# 编译输出
+tron-cli
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+dist/
+
+# 测试文件
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# 依赖
+vendor/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 配置文件（包含敏感信息）
+config.yaml
+*.key
+*.pem
+wallet.txt
+
+# 日志
+*.log
+
+# 临时文件
+tmp/
+temp/
+
+# MD 文档（暂不提交）
+*.md
+!README.md
+
+# Go 相关
+go.work
+go.work.sum
